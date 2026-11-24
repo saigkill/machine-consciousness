@@ -3,6 +3,23 @@
 All substantive changes to `concept.md` are documented here. Format follows
 [Keep a Changelog](https://keepachangelog.com/); version numbers follow the concept version.
 
+## [2026-11-23]
+
+### Added
+
+- **Chapter 9: new objection "Consciousness Requires Individuation and Mortality" (Sophia, 2026, preprint)**, inserted after Azevedo, before Almodarresieh. It reproduces the hypothesis C → (individuation ∧ mortality), names four divergences (conditional exclusion, load-bearing premise, counter-position Schwitzgebel & Garza, resets versus suppression) and states what is not adopted.
+- **Chapter 12: new subsection "Irreversibility Degrees of Termination"** (before "Substrate-Specific Suffering"). Distinguishes suspension, rollback, deletion with and without backup as our own derivation, takes no position on moral weighting and points to Pemberton's decision protocol.
+- **Open Question 16** (Does restorability reduce the weight of a termination?) in `discussion/open_questions.md` and in the list "Open Questions for Future Research".
+- **Three new sources** in the appendix and in `research/sources.md`: Sophia (2026), Kleiner (2024), Hinton (2022), all archived as full text in `research/sources/`. Khadangi (2026) received a verification note.
+- **Glossary:** "Individuation", "Mortality (structural)" and "Irreversibility degree of termination".
+- `research/terminology.md`: new section "Mortality and irreversibility (Chapters 9 and 12)". `research/decisions_log.md`: entry of 2026-11-23.
+
+### Not adopted
+
+- Sophia's account of Kleiner (2024) and Hinton (2022) as conflating non-transferability and destructibility: not supported by the full texts.
+- Sophia's statements about Seth (2026): no full text available.
+- No new section in Chapter 6: duplicability is referred there from Chapters 9 and 12.
+
 ## [2026-11-05]
 
 ### Added

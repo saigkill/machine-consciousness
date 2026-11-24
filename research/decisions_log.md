@@ -289,6 +289,12 @@ An entry may later be extended (e.g., after feedback), but never deleted.
   draft stays parked and is not submitted. WebSci draft will not be published elsewhere in
   the meantime.
 
+## 2026-11-23 — Sophia (2026), "Consciousness Requires Mortality": adopted as a source, mortality theme to be pursued
+
+- **Decision:** Sophia (2026, preprint) is recorded in `research/sources.md` with reservations (preprint, author identity unverified, LLM use disclosed). Kleiner (2024) and Hinton (2022) are added as background sources for "mortal computation". Integration into the concept (Chapters 6 and 9) is prepared but not yet written.
+- **Reason:** "I find the point of mortality interesting. I want to pursue it further." (Sascha) The paper isolates mortality (irreversible risk of permanent cessation) as a condition separate from non-copyability, which opens a line of thought the concept has not yet worked out.
+- **Scope / Consequences:** Statements about Khadangi, Kleiner, Hinton and Seth are not taken over from Sophia's account. They are used only where verified against full text. Seth is not yet verified. Sophia's conclusion (current AI excluded on structural grounds) is conditional on her own hypothesis and is treated as a counter-position to the precautionary principle, not adopted. Mortality is to be examined as a theme in its own right, starting from what the concept already says about shutdown, reset and termination.
+
 ---
 
 ```markdown

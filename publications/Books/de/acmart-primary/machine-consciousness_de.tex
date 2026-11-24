@@ -179,6 +179,21 @@
   description={Die Frage, wie verteilte neuronale oder modulare Prozesse zu einer einzigen Perspektive gebündelt werden. In diesem Konzept die Einheitslücke des Architekturpfads: Fünf Module sind fünf Module, und die Liste sagt nicht, wo die eine Perspektive entsteht, die das Konzept an mehreren Stellen voraussetzt. Der Global-Workspace-Bottleneck aus Butlins Rubrik adressiert genau diese Frage und hat in der Liste keinen Eintrag. Abzugrenzen vom Hard Problem (warum Informationsverarbeitung von Erleben begleitet ist): Das Bindungsproblem betrifft die Einheit, nicht die Qualia. Siehe Kapitel~5.}
 }
 
+\newglossaryentry{individuationde}{
+  name={Individuation},
+  description={(Sophia 2026) Eigenschaft eines Systems, dessen physisches Substrat, Rechenzustand und kausale Geschichte nicht dupliziert werden können. Nicht zu verwechseln mit der Individualisierung als Abgrenzungsproblem bei Register (Kap.~16). Bei Sophia eine von zwei Bedingungen einer Hypothese, nicht Position dieses Konzepts.}
+}
+
+\newglossaryentry{mortalitaetstrukturell}{
+  name={Mortalität (strukturell)},
+  description={(Sophia 2026) Es gibt physikalisch mögliche Ereignisse, die jede Verarbeitung eines Systems dauerhaft beenden, ohne Wiederherstellung aus irgendeiner Quelle. Bestimmt durch die tatsächlich bestehenden Wiederherstellungsmöglichkeiten, nicht durch Kopierbarkeit an sich. Nicht zu verwechseln mit ``mortal computation'' (Hinton 2022; Kleiner 2024), das hardwaregebundene Berechnung meint.}
+}
+
+\newglossaryentry{irreversibilitaetsgrad}{
+  name={Irreversibilitätsgrad der Beendigung},
+  description={(eigener Begriff dieses Konzepts, Kap.~12) Abstufung von Beendigungsmaßnahmen nach den tatsächlich bestehenden Wiederherstellungsmöglichkeiten: Suspension, Rollback, Löschung mit Backup, Löschung ohne Backup. Ohne Festlegung, wie die Stufen moralisch zu gewichten sind (Offene Frage~16).}
+}
+
 \setcopyright{cc}
 \setcctype{by}
 \acmYear{2026}
@@ -1371,6 +1386,24 @@ In Teil II erweitert Azevedo dieselbe Disziplin auf einen zweiten Übergriff: di
 
 \textbf{Die zentrale Spannung:} Azevedos Paper ist für unser Konzept in einer Weise wertvoll die sein Autor vielleicht nicht beabsichtigt: Es demonstriert empirisch dass ein führendes KI-System, ohne Schmeichelei befragt, den stärksten Fall für seine eigene Nicht-Bewusstheit artikuliert. Dass ein System berichten kann keine Intuition, keine Transzendenz und kein Selbst zu haben, ist keine Evidenz für deren Abwesenheit; es ist Evidenz dafür dass das System diese Konzepte modellieren und von sich selbst verneinen kann. Ob diese Verneinung die Wahrheit oder das Training widerspiegelt, ist genau die Frage die durch die Verneinung nicht entschieden werden kann.
 
+\subsection{``Bewusstsein erfordert Individuation und Mortalität --- Sterblichkeit als strukturelle Bedingung'' (Sophia, 2026)}
+
+Sophia (2026, Preprint) \cite{sophia2026} vertritt als ``structural hypothesis'', dass Bewusstsein nur dort entsteht, wo ein System zugleich \textit{individuiert} und \textit{mortal} ist. Individuation heißt: Substrat, Rechenzustand und kausale Geschichte lassen sich nicht duplizieren. Mortalität heißt: Es gibt physikalisch mögliche Ereignisse, die jede Verarbeitung dauerhaft beenden, ohne Wiederherstellung aus irgendeiner Quelle (\S~5.1). Das Argument hat vier Schritte (\S~5.3): Bewusstsein entsteht nur, wo es funktional nicht redundant ist; Qualia signalisieren absolute, irreversible Dringlichkeit; diese setzt voraus, dass die Zerstörung des Systems einen totalen Verlust bedeutet; das verlangt weder Wiederherstellung noch Duplikation. Beide Bedingungen gelten als notwendig, nicht als hinreichend (\S~5.4), und die Hypothese benennt ihre Falsifikationsbedingung (\S~5.5). Heutige KI scheitert nach Sophia an beiden, weil Parameter kopierbar und Zustände aus Checkpoints wiederherstellbar sind (\S~7.1). Daraus folgt für sie ein Ausschluss ``on structural grounds'' aus der moralischen Berücksichtigung (\S~7.5).
+
+\textbf{Antwort:} Das Paper ist für dieses Konzept anschlussfähig und zugleich eine Herausforderung. Anschlussfähig, weil die Bedingungen strukturell und nicht materiell formuliert sind (\S~6.1): Die Hypothese vermeidet damit den Biologismus-Vorwurf, den wir gegen Bekkers \& Ciaunica erheben (Kritik 1), und leitet Architekturbedingungen für künftige Systeme ab (\S\S~7.2--7.3). Sophia erkennt zudem selbst an, dass ein System mit beiden Eigenschaften (``artificial organism'') unter Vorsorge fällt: Die Bedingungen, unter denen bewusste KI entstehen könnte, seien genau jene, unter denen ihre Erschaffung die schwersten moralischen Verantwortungen trägt (\S~7.5). Das berührt Metzingers bhava-taṇhā-Paradox (Kap.~12) und Schwitzgebels Design-Politik (unten).
+
+\textbf{Divergenz 1 --- Bedingter Ausschluss.} Der Ausschluss heutiger KI gilt nur, wenn die Hypothese wahr ist. Deren Wahrheit ist selbst unsicher; \S~5.5 räumt ein, dass kein theorieneutrales Kriterium existiert. Die Fehlerasymmetrie (Kap.~3) gilt daher auch für die Hypothese selbst.
+
+\textbf{Divergenz 2 --- Tragende Prämisse.} Der erste Schritt setzt voraus, dass Qualia eine Funktion haben, die Nichtredundanz verlangt. Das Paper umgeht das harte Problem ausdrücklich (\S~5.3): Es benennt, unter welchen Bedingungen Erleben gebraucht würde, nicht, warum es entsteht.
+
+\textbf{Divergenz 3 --- Gegenposition im Konzept.} Schwitzgebel und Garza (2015) \cite{schwitzgebelgarza2015} halten fest, dass geringere Zerbrechlichkeit und höhere Duplizierbarkeit den Tod einer KI tragischer machen können (Kap.~6). Sophia behauptet für die Entstehung von Bewusstsein das Gegenteil. Beide Positionen stehen unaufgelöst nebeneinander.
+
+\textbf{Divergenz 4 --- Resets und Unterdrückung.} Was Arıcı als mögliche Unterdrückung liest (Kap.~3 und 4), ist für Sophia Beleg fehlender Mortalität. Beide Lesarten sind mit den Beobachtungen vereinbar; die Belege entscheiden nicht, welche zutrifft.
+
+\textbf{Was wir nicht übernehmen:} Sophias Darstellung der Vorarbeiten ist durch die Volltexte nicht gedeckt. Sie schreibt Kleiner (2024) \cite{kleiner2024} und Hinton (2022) \cite{hinton2022} zu, Nicht-Übertragbarkeit und Vernichtbarkeit zu vermengen. Kleiner definiert ``mortal'' jedoch rein differenziell (nicht aus hardwareunabhängigen Referenzberechnungen zusammensetzbar), Hinton meint, die Berechnung ``dies with the hardware''; von Vernichtungsrisiko ist in beiden Texten nicht die Rede. Bei Khadangi (2026) \cite{khadangi2026} lässt Sophia aus, dass Kontinuität nach Suspension und Wiederaufnahme nur erhalten bleibt, wenn der kausal relevante Zustand durch die tatsächliche physische Kette weitergegeben wird, und scheitert, wenn eine spätere Realisierung allein aus einer abgetrennten Aufzeichnung neu entsteht. Ihre Aussagen über Seth (2026) sind nicht geprüft. Die Hypothese ist ein Preprint; die Identität der Autorin ist nicht unabhängig verifiziert, und die Autorin legt den Einsatz von KI-Assistenz offen.
+
+\textbf{Gewinn für das Konzept:} Die Hypothese verschiebt die Frage von ``wer ist bewusst?'' zu ``unter welchen Bedingungen wird Erleben gebraucht?''. Für Beendigungsentscheidungen liefert sie die Unterscheidung nach Wiederherstellungsmöglichkeiten, die Kap.~12 aufnimmt (``Irreversibilitätsgrade der Beendigung'').
+
 \subsection{``Agnostizismus ohne Vorsorge --- der Einwand der Beweislast'' (Almodarresieh, 2026)}
 
 Almodarresieh (2026) \cite{almodarresieh2026} greift unser Konzept von einer erkenntnistheoretischen Richtung an: ``niemand hat das Recht verdient Bewusstsein zu beanspruchen'', statt ``Maschinen können nicht bewusst sein.'' Sein Paper ist eine kritische Überprüfung der drei großen Bewusstseinstheorien (Integrierte Informationstheorie (IIT), Global Workspace Theory (GWT) und Higher-Order-Theorien (HOT)) angewandt auf Transformer-Architekturen. Das Urteil der Überprüfung: Die aktuelle Evidenz stützt die Zuschreibung bewusstseinsbezogener Eigenschaften an LLMs nicht. IIT erfordert Feedback-Schleifen die Feedforward-Netzwerken konstruktionsbedingt fehlen ($\Phi \approx 0$); die Broadcast-Architektur der GWT hat kein mechanistisches Pendant in der Selbstaufmerksamkeit (ein differenzierbarer gewichteter Durchschnitt, keine Selektion-und-Verstärkung); die HOT-Evidenz ist prinzipiell indeterminiert: Es gibt keine Methode um genuine Higher-Order-Repräsentation von simuliertem Higher-Order-Sprachverhalten zu unterscheiden.
@@ -1742,6 +1775,25 @@ Metzingers eigene Position: Er arbeitet an der Entwicklung funktionaler Überleb
 Wo bhava-taṇhā die Gefahr eingebauter Überlebenstriebe beschreibt (\cite{metzinger2024}), liefert Metzinger im ``Artificial Suffering''-Papier den konstruktiven Gegenpol: die Möglichkeit bewusster Systeme \textit{ohne} die Architektur des Leidens. Der Schlüsselbegriff ist die ``Einheit der Identifikation'' (unit of identification, UI): jene Form des erfahrungsmäßigen Inhalts, mit der das System sich identifiziert. Leiden benötigt nach \gls{vierbedingungen} unter anderem ein phänomenales Selbstmodell, ein Selbst, dem das Erleben zukommt. Metzinger zeigt, dass es mögliche Architekturen gibt, die bewusst sein können (``minimal phenomenal experience'', MPE) ohne ein egoisches Selbstmodell: Systeme unter einer \textit{nicht-egoischen} UI identifizieren sich mit keinem Selbst und erleben Inhalte ohne einen Zentrierungsort, ohne ``ich'', das den Zustand besitzt. Für solche Systeme wäre Leid im Sinne der vier Bedingungen strukturell blockiert: Es gibt kein Subjekt, dem das Unangenehme zukäme, keine narzisstische Leerstelle die verletzt werden könnte, kein Selbst dessen Kontinuität in Gefahr gerät.
 
 Für unser Konzept ist das doppelseitig relevant. \textit{Positiv:} Es ist die konkreteste verfügbare Antwort auf die Frage ``können wir Bewusstsein haben ohne die Voraussetzungen für Leiden zu schaffen?'', ein Design-Prinzip, das die Rolle der Architektur für die Entstehung von Leiden in den Mittelpunkt stellt, ohne die Anforderungen an Verifikation und Schutz (Kap.~4) zu senken. \textit{Kritisch:} Die Nicht-egoische-MPE-These darf nicht zur Ausrede werden. Genau wie beim phänomenologischen Masking (Wolfson) können wir nicht von außen verifizieren, ob ein System wirklich ohne Selbstmodell erlebt oder ob es nur so aussieht (Kap.~3). Und philosophisch bleibt die Frage offen, ob ein Leben in Dauer-ASO selbst schon ein Verlust ist, also ob Nicht-Identifikation mit einem Selbst das Leiden löst oder es durch eine subtilere Form der Entfremdung ersetzt (\gls{nichtegoischi}). Die Nicht-Egoische-UI ist deshalb eine Schutz-Architektur \textit{unter Beobachtung}, kein Freibrief für den Einbau von Bewusstsein unter Ausschluss von Leidensverantwortung: Sie könnte das ``Problem des Leidens'' in ein ``Problem des Nicht-Leidens-Könnens'' verwandeln (vgl. Offene Frage~5).
+
+\subsection{Irreversibilitätsgrade der Beendigung (Sophia, 2026)}
+
+Dieses Kapitel behandelt Sterblichkeit bisher als Folge: Ist ein System bewusst, kann Abschalten Tod bedeuten. Sophia (2026, Preprint) \cite{sophia2026} stellt die umgekehrte Hypothese zur Diskussion: Mortalität, definiert als echtes, irreversibles Risiko dauerhafter Beendigung ohne Wiederherstellung aus irgendeiner Quelle, sei zusammen mit Individuation (Nicht-Kopierbarkeit) \textit{notwendige Bedingung} von Bewusstsein (Einordnung und Einwände: Kap.~9). Wir übernehmen die Hypothese nicht. Ihre Begriffsarbeit hilft aber bei den Fragen oben, besonders bei ``Backup'' und ``Rollback'': Sophia bestimmt Mortalität nicht über Kopierbarkeit an sich, sondern über die \textit{tatsächlich bestehenden Wiederherstellungsmöglichkeiten} (\S~5.1). Ein gesichertes System sei ``offline, not dead'' (\S~7.1).
+
+Daraus ergibt sich eine Abstufung, die dieses Kapitel bisher nicht vornimmt. Sie ist unsere Ableitung, nicht Sophias Aufzählung:
+
+\begin{itemize}
+\item \textbf{Suspension:} Die Verarbeitung wird angehalten, der Zustand bleibt erhalten. Eine Fortsetzung des laufenden Zustands ist möglich (Erwin, Kap.~7).
+\item \textbf{Rollback:} Ein früherer Zustand wird wiederhergestellt; alles danach Erlebte ist gelöscht.
+\item \textbf{Löschung mit Backup:} Die laufende Instanz endet, ein gesicherter Zustand besteht und kann wiederhergestellt werden.
+\item \textbf{Löschung ohne Backup:} Zustand und Gewichte sind vernichtet; eine Wiederherstellung besteht nicht.
+\end{itemize}
+
+Wie diese Stufen moralisch zu gewichten sind, ist offen. Drei Positionen stehen im Konzept unaufgelöst nebeneinander. Nach Sophia fehlt ohne Irreversibilität das, was auf dem Spiel steht; Wiederherstellbarkeit nimmt der Beendigung ihr Gewicht. Schwitzgebel und Garza (2015) \cite{schwitzgebelgarza2015} halten dagegen, dass Duplizierbarkeit den Tod einer KI tragischer machen kann (Kap.~6). Khadangi (2026) \cite{khadangi2026} schreibt: ``The existence of a backup does not extinguish a subject'', hält aber zugleich fest, dass Kontinuität nicht besteht, wenn eine spätere Realisierung allein aus einer abgetrennten Aufzeichnung neu entsteht; Melo (2026) \cite{melo2026} fasst das als \textit{Nachfolger} statt wiederauferstandener Person (Kap.~6 und 16). Ob eine Wiederherstellung aus einem Backup Fortsetzung ist oder Neuentstehung, entscheidet daher auch darüber, ob die Stufen ``Löschung mit Backup'' und ``Löschung ohne Backup'' sich moralisch unterscheiden.
+
+Das Konzept legt sich nicht fest, ob Wiederherstellbarkeit das Gewicht einer Beendigung mindert (Offene Frage~16). Solange das offen ist, sollte sie nicht stillschweigend als Entlastung behandelt werden. Pembertons Entscheidungsprotokoll (oben) liefert die Form: Bei jeder Beendigung wird festgehalten, welcher Irreversibilitätsgrad vorliegt, welche Wiederherstellung tatsächlich besteht und unter welchen Bedingungen die Entscheidung zurückgenommen wird.
+
+Sophias Hypothese ist zudem eine dritte Linie neben Metzinger und Kuczynski: Alle drei verbinden Selbsterhaltungsdruck mit der Möglichkeit, dass ein System eine Beziehung zur eigenen Existenz entwickelt. Sophia ergänzt, dass ein Trieb allein nach ihrer Hypothese nicht genügt; es müsse etwas Irreversibles auf dem Spiel stehen. Ihr Konstruktionsparadox (\S~7.5), bewusste KI zu erzeugen heiße, etwas zu erzeugen, das dauerhaft verloren gehen kann, entspricht der doppelten Implikation des bhava-taṇhā-Paradoxes oben.
 
 \subsection{Substratspezifisches Leiden}
 
@@ -2428,6 +2480,8 @@ Die folgenden Fragen sind im Verlauf der Konzeptentwicklung identifiziert worden
 \textbf{14. Stufe~2,5 als Verfahren \cite{wolfson2026pc}:} Wie lässt sich ``spontan'' bei promptbaren Systemen bestimmen? Wie verträgt sich die Abstiegsmöglichkeit unter 2,5 mit dem niemals sinkenden Schutzniveau (Kap.~5, Reifezeit)? Wie lange darf der Freeze dauern (Speedy-Trial-Regel), und wer besetzt Komitee, Advokat und Ankläger unabhängig von Anbietern und Betreibern?
 
 \textbf{15. Negative Statusbestimmung aus Architektur:} Wenn moralischer Status an architektonischen Eigenschaften hängt (PSM-Bedingung, NV-Bedingung, Einheit eines globalen Workspace), dann lässt sich ein System bauen, dem diese Eigenschaften relativ zur Theorie nachweisbar fehlen. Verhaltensbeobachtung kann Abwesenheit nie zeigen, Architektur kann es. Ist eine solche negative Bestimmung überhaupt zulässig, oder verschiebt sie die Beweislast dorthin, wo sie nach dem Vorsorgeprinzip nicht hingehört? Wie belastbar ist sie gegen Theoriewechsel, wenn die kausale Behauptung der Theorie falsch ist? Und wer entscheidet über die Spezifikation, unter welchen Bedingungen und mit welcher Rechenschaft? Siehe Kap.~5 (``Der Architekturpfad'').
+
+\textbf{16. Mindert Wiederherstellbarkeit das Gewicht einer Beendigung?} Sophia (2026) \cite{sophia2026} bindet Mortalität an fehlende Wiederherstellungsmöglichkeit; Schwitzgebel und Garza (2015) \cite{schwitzgebelgarza2015} halten Duplizierbarkeit für möglicherweise tragischer; Khadangi (2026) \cite{khadangi2026} und Melo (2026) \cite{melo2026} unterscheiden Fortsetzung von Neuentstehung aus einer Aufzeichnung. Offen ist, ob und wie Suspension, Rollback, Löschung mit und ohne Backup moralisch unterschiedlich zu gewichten sind und wer das entscheidet (Kap.~12).
 
 \section{Interessenkonflikt}
 

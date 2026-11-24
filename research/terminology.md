@@ -132,6 +132,20 @@ C_I/C_P untranslated).
 
 ---
 
+## Mortality and irreversibility (Chapters 9 and 12)
+
+| German | English | Note |
+|---|---|---|
+| Individuation | individuation | Sophia 2026: non-copyability of substrate, state and causal history; keep distinct from "Individualisierung" as the boundary problem (Register 2025, Ch. 16) |
+| Mortalität (strukturell) | mortality (structural) | Sophia 2026: no restoration from any source; defined by actual restoration possibilities |
+| mortale Berechnung | mortal computation | Hinton 2022 / Kleiner 2024: hardware-bound computation; do not equate with structural mortality |
+| Irreversibilitätsgrad der Beendigung | degree of irreversibility of termination | own term (Ch. 12): suspension, rollback, deletion with / without backup |
+| Wiederherstellbarkeit | restorability | Ch. 12; Open Question 16 |
+| Suspension | suspension | Ch. 12; Erwin Ch. 7 |
+| Rollback | rollback | Ch. 12 |
+
+---
+
 ## Glossary reference
 
 The detailed glossary with definitions lives in `concept/de/concept.md` (section "Glossar").

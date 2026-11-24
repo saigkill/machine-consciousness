@@ -1,0 +1,3 @@
+# Statement on the use of generative AI (DRAFT, author to complete and confirm)
+
+3. **Usage of AI:** AI helped while working in this project. My work based on the german concept. Sadly i don't speak english very well. So the english concept and also the Books under 'publications' was synchronized and translated automatically with AI. Also some of the articles was previous in german, but translated in english via AI. AI helped with the pre-selection and screening of sources. The sources were selected manually using the procedure described in the "Literature Review". AI regularly searches the source file for preprint publications what was published.

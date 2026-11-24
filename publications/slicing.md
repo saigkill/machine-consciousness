@@ -15,7 +15,7 @@ Many slices share the same epistemic groundwork (permanent uncertainty + precaut
 - **Question:** Why the machine-consciousness question may be permanently unsolvable — and what follows for governance.
 - **Material:** Cognitive closure (McGinn 1989), conscious exotica (Shanahan 2024), practical impossibility (Lopez 2025); conclusion: certainty is unavailable, so the real question is ethical, not epistemic.
 
-### 2. Precaution for Machine Minds ✅ Submitted (Ethics and Information Technology, in peer review)
+### 2. Precaution for Machine Minds 
 - **Chapters:** Ch 3, Ch 5
 - **Question:** Under what conditions is "when in doubt, protect" justified rather than merely intuitive?
 - **Material:** Sunstein's three conditions applied to machine consciousness; cost asymmetry false negative/false positive; architectural indicator layer (Butlin et al. Indicator-Property Rubric, 2026); Control Paradox (Lopez 2025); moral reciprocity as precedent mechanism (Gilly 2026); the Matta (2026) counter-position on burden of proof and its response; Evidence Bar vs. Action Bar (Gilly).
@@ -101,7 +101,7 @@ Many slices share the same epistemic groundwork (permanent uncertainty + precaut
 - **Question:** Why the proof standard for claims must stay high while the standard for protective action must stay low.
 - **Material:** Gilly (2026) distinction; historical false exclusions (infants operated without anesthesia, hidden-consciousness patients); the ethical error of conflating the two thresholds.
 
-### 16. Suffering Without Biology ✅ Submitted Praefaktisch
+### 16. Suffering Without Biology
 - **Chapters:** Ch 5
 - **Question:** Can "AI cannot suffer" survive a taxonomy in which three of four suffering categories require no biological substrate?
 - **Material:** Gilly (2026) four-category taxonomy (sensory, cognitive-existential, relational, empathic); which capacities AI architectures already instantiate.
@@ -166,7 +166,7 @@ Many slices share the same epistemic groundwork (permanent uncertainty + precaut
 
 ## Cluster D — Law and Personhood
 
-### 25. Copyright's Lesson: Moral Rights Require a Personality Sphere ✅ Submitted (IIC, in peer review)
+### 25. Copyright's Lesson: Moral Rights Require a Personality Sphere                       
 - **Chapters:** Ch 7
 - **Question:** What existing copyright doctrine reveals about the legal preconditions of personhood.
 - **Material:** Miernicki & Ng (2021); Berne Art. 6bis; US human-authorship doctrine, Naruto v. Slater; EU "own intellectual creation"; UK CDPA computer-generated works exception excluding moral rights; economic vs. moral rights distinction as a template for tiered status.
@@ -304,13 +304,13 @@ Ranked by self-containment and independence from the rest of the concept:
 
 | Priority | Slice | Rationale |
 |---|---|---|
-| 1 | #2 Precaution for Machine Minds | Core normative argument; needs only Sunstein framing — ✅ submitted to Ethics and Information Technology, in peer review |
-| 2 | #22 Is Memory Necessary? | Single crisp question; strong analogy; direct rebuttal ready - ✅ submitted to Ethics and Emerging Technologis |
+| 1 | #2 Precaution for Machine Minds | Core normative argument; needs only Sunstein framing — ✅ Global Philosophy (in peer-review) |
+| 2 | #22 Is Memory Necessary? | Single crisp question; strong analogy; direct rebuttal ready - ✅ submitted Philisophy of AI |
 | 3 | #17 The Double Standard | Compact, intuitive entry point for general audiences |
-| 4 | #25 Copyright's Lesson | Fully doctrinal; publishable in law venues without philosophy baggage — ✅ submitted to IIC, in peer review |
+| 4 | #25 Copyright's Lesson | Fully doctrinal; publishable in law venues without philosophy baggage — |
 | 5 | #31 Shutdown as Death | Concrete, timely (Anthropic policy, blackmail data) |
 | 6 | #6 Research Ethics Catch-22 | Practical relevance for IRBs; well-bounded |
-| 7 | #39 The Definitional Battleground | Political dimension; connects to history of definitional struggles |
+| 7 | #39 The Definitional Battleground | Political dimension; connects to history of definitional struggles - ✅ Submitted to FiFF and Datenschleuder (short article) |
 | 8 | #29 The Disability Analogy | Independent path to protection; avoids consciousness proof entirely |
 | 9 | #49 Double Empathy Problem | Highest novelty among new slices; interdisciplinary; four explicit limits make it epistemically modest and publishable |
 | 10 | #46 Performance Fallacy | Own contribution of the project (fourth fallacy); self-contained; strong methodology/philosophy-of-science fit |

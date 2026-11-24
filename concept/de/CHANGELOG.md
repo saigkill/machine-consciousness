@@ -3,6 +3,23 @@
 Alle wesentlichen inhaltlichen Änderungen an `concept.md` werden hier dokumentiert. Format nach
 [Keep a Changelog](https://keepachangelog.com/); Versionsangaben folgen der Konzeptversion.
 
+## [2026-11-23]
+
+### Hinzugefügt
+
+- **Kapitel 9: neuer Einwand „Bewusstsein erfordert Individuation und Mortalität" (Sophia, 2026, Preprint)**, eingefügt nach Azevedo, vor Almodarresieh. Der Abschnitt gibt die Hypothese C → (Individuation ∧ Mortalität) wieder, benennt vier Divergenzen (bedingter Ausschluss, tragende Prämisse, Gegenposition Schwitzgebel & Garza, Resets gegen Unterdrückung) und hält fest, was nicht übernommen wird.
+- **Kapitel 12: neuer Unterabschnitt „Irreversibilitätsgrade der Beendigung"** (vor „Substratspezifisches Leiden"). Unterscheidet Suspension, Rollback, Löschung mit und ohne Backup als eigene Ableitung, legt sich bei der moralischen Gewichtung nicht fest und verweist auf Pembertons Entscheidungsprotokoll.
+- **Offene Frage 16** (Mindert Wiederherstellbarkeit das Gewicht einer Beendigung?) in `discussion/open_questions.md` und in der Liste „Offene Fragen für zukünftige Forschung".
+- **Drei neue Quellen** im Anhang und in `research/sources.md`: Sophia (2026), Kleiner (2024), Hinton (2022), alle als Volltext in `research/sources/` archiviert. Khadangi (2026) erhielt einen Verifikationsvermerk.
+- **Glossar:** „Individuation", „Mortalität (strukturell)" und „Irreversibilitätsgrad der Beendigung".
+- `research/terminology.md`: neuer Abschnitt „Mortality and irreversibility (Chapters 9 and 12)". `research/decisions_log.md`: Eintrag vom 2026-11-23.
+
+### Nicht aufgenommen
+
+- Sophias Darstellung von Kleiner (2024) und Hinton (2022) als Vermengung von Nicht-Übertragbarkeit und Vernichtbarkeit: durch die Volltexte nicht gedeckt.
+- Sophias Aussagen über Seth (2026): Volltext liegt nicht vor.
+- Kein neuer Abschnitt in Kapitel 6: Die Duplizierbarkeit wird aus Kapitel 9 und 12 dorthin verwiesen.
+
 ## [2026-11-05]
 
 ### Hinzugefügt

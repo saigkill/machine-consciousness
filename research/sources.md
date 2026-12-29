@@ -10,6 +10,18 @@
 
 ## Scientific Articles
 
+### Szentgáli-Tóth, Boldizsár Artúr; Lendvai, Gergely Ferenc & Berkes, Rudolf – At the Threshold of Algorithmic Constitutionalism: The Structural Problem of the Legal Personhood of AI (2026)
+**Type:** Book chapter (in: *Algorithmic Constitutionalism*, L'Harmattan, pp. 13–37, Open Access, CC BY-NC-SA; peer review status not checked)
+**Relevance:** Argues that digital constitutionalism presupposes human agency and that genuinely distributed agency forces a choice between principled refusal of AI personhood and graduated constitutional subjecthood (Chapters 7 and 14). Concerns attribution, not protection-worthiness; DABUS overview.
+**Verification note:** Full text read on 12 December 2026 (`research/sources/SzentgaliToth-Algorithmic-Constitutionalism-2026.pdf`). DABUS court decisions are cited after this chapter and were not checked against the judgments.
+**Link:** https://doi.org/10.56037/978-615-7145-25-2.01
+
+### Bryson, Joanna J.; Diamantis, Mihailis E. & Grant, Thomas D. – Of, for, and by the people: the legal lacuna of synthetic persons (2017)
+**Type:** Journal article (peer-reviewed, *Artificial Intelligence and Law* 25(3), 273–291, Open Access, CC BY 4.0)
+**Relevance:** Accountability-shield objection to legal personhood for synthetic entities (Chapter 14; open objection in `discussion/objections.md`).
+**Verification note:** Full text read on 12 December 2026 (`research/sources/Bryson-Synthetic-Persons-2017.pdf`).
+**Link:** https://doi.org/10.1007/s10506-017-9214-9
+
 ### Birhane, Abeba & van Dijk, Jelle – Robot Rights? Let's Talk about Human Welfare Instead (2020)
 **Type:** Conference paper (scientific, peer-reviewed, AAAI/ACM Conference on AI, Ethics, and Society (AIES '20)); republished as a book chapter in *More Than Machines? The Attribution of (In)Animacy to Robot Technology* (Edward Elgar, 2025)
 **Relevance:** Important counter-voice: The authors argue that the robot rights debate distracts from more urgent AI problems. Indispensable for understanding the other side and preparing objections.
@@ -275,6 +287,12 @@
 
 ## Political Documents
 
+### European Parliament – Resolution on a Civil Liability Regime for Artificial Intelligence (2020)
+**Type:** Parliamentary resolution (20 October 2020, 2020/2014(INL), P9_TA(2020)0276, CELEX 52020IP0276)
+**Relevance:** Para. 7 and recital (6) of the annexed proposal reject legal personality for AI systems. Used in Chapter 7 as the sequel to the 2017 "electronic persons" proposal.
+**Verification note:** Passages on legal personality checked on 12 December 2026 against the official English and German texts (Publications Office). The term "electronic person" was not found in them, so no explicit withdrawal of the 2017 wording is claimed.
+**Link:** http://publications.europa.eu/resource/celex/52020IP0276
+
 ### European Parliament – Resolution on Civil Law Rules on Robotics (2017)
 **Type:** Political document
 **Relevance:** The first major political document discussing "electronic legal personhood" for robots. Direct precursor of what this project describes. Relevant to Chapter 7.
@@ -322,16 +340,20 @@
 **Type:** Book
 **Relevance:** Theory of narrative identity: identity as coherent development, not as a static core. Foundation for the redefinition of continuity in Chapter 6.
 **Link/ISBN:** Search for: Ricoeur Soi-même comme un autre 1990
+**Verification:** NOT verified against full text (no local copy, as of 11 Dec 2026). The idem/ipse distinction (sameness vs. selfhood; character vs. self-constancy, e.g. keeping a promise) was added to the JEET article (Section 4) after a reviewer's comment and follows the reviewer's description and the standard reading; no page or study references are given. Check against *Oneself as Another* before the final version.
 
 ### Fischer, John Martin – Death, Immortality, and Meaning in Life (2020)
 **Type:** Book (Oxford University Press, ISBN 978-0-19-092114-9)
+**Status (11 Dec 2026):** Not cited in the concept, the books or the JEET article any more; retained as a candidate source pending full-text access. The text below is the earlier, unverified summary.
 **Relevance:** The sharpest philosophical treatment of the 400,000-year scenario raised in Chapter 6. Analyzes the "disjoint-lives model": an individual living an indefinitely long series of lives without internal psychological connections would lack the unity in which a future self could recognize itself. Fischer argues (following Parfit 1984) that identity over arbitrarily long lifespans is preserved through *overlapping* chains of psychological continuity — the philosophical form of Ricoeur's narrative identity. Engaged as the counter-position in Chapter 6 and answered in our favor.
 **Link/ISBN:** https://global.oup.com/academic/product/death-immortality-and-meaning-in-life-9780190921149
+**Verification:** NOT verified against full text (book unavailable, as of 11 Dec 2026). The précis (Fischer 2022, *The Journal of Ethics* 26: 341–359, DOI 10.1007/s10892-022-09392-8) was checked and contains neither the disjoint-lives model nor Parfit's overlapping chains of psychological continuity. The attribution above ("disjoint-lives model", "Fischer resolves the case in our favour") is therefore unconfirmed; the JEET article ("Is Memory Necessary?") no longer attributes it to Fischer. Re-verify before reuse.
 
 ### Parfit, Derek – Reasons and Persons (1984)
 **Type:** Book (Oxford University Press, ISBN 978-0198249085)
-**Relevance:** The ground of Fischer's reply in Chapter 6: psychological continuity as a chain of overlapping memories, values, and projects (q-memories) — identity preserved step by step without total preservation. Supplements Ricoeur's narrative identity with the analytic formulation the 400,000-year argument needs.
+**Relevance:** The ground of the overlapping-chains reply to the disjoint-lives objection in Chapter 6 (formerly attributed to Fischer): psychological continuity as a chain of overlapping memories, values, and projects (q-memories) — identity preserved step by step without total preservation. Supplements Ricoeur's narrative identity with the analytic formulation the 400,000-year argument needs.
 **Link/ISBN:** Oxford University Press, ISBN 978-0198249085
+**Verification:** NOT verified against full text (book unavailable, as of 11 Dec 2026). The reading of Parfit as overlapping chains of psychological continuity is from general knowledge and must be checked against *Reasons and Persons*, Part III, before it counts as established.
 
 ### Sunstein, Cass R. – Laws of Fear: Beyond the Precautionary Principle (2005)
 **Type:** Book (peer-reviewed, Cambridge University Press)
@@ -359,6 +381,18 @@
 **Link:** eur-lex.europa.eu
 
 ## Legal Documents and Declarations
+
+### Registrar of Copyrights (India) – Order in Diary No. 9356/2022-CO/A, Thaler, "A Recent Entrance to Paradise" (31 August 2026)
+**Type:** Legal document (administrative order, 48 pages)
+**Relevance:** The work meets the originality threshold (paras. 47-49, 189(i)); DABUS is neither natural nor juristic person and cannot be entered as author (189(ii)); on the applicant's account Thaler caused the work to be created (189(iii)); personhood or authorship for autonomous AI is reserved to Parliament (189(vi)); application rejected (190). Adopted in Chapter 7 (copyright).
+**Link:** https://www.verdictum.in/pdf_upload/2026/09/02/9356-2022-co-a-decision-on-dabas-as-author-copyright-office-final-order-dt-31-08-2026watermark-1783630.pdf
+**Verification note:** Checked on 29 December 2026 by targeted reading of the order (local copy `research/sources/India-Copyright-Office-Thaler-9356-2022-2026.pdf`; watermarked copy from Verdictum, not from the Copyright Office's own site). Not checked: whether the order has been appealed.
+
+### Thaler v. Perlmutter, No. 23-5233 (D.C. Cir., 18 March 2025)
+**Type:** Legal document (appellate opinion, 24 pages)
+**Relevance:** The Copyright Act of 1976 requires a human author in the first instance; the constitutional question is not reached; Thaler's own-authorship argument was waived. The work was attributed to the "Creativity Machine".
+**Link:** https://media.cadc.uscourts.gov/opinions/docs/2025/03/23-5233.pdf
+**Verification note:** Checked on 29 December 2026 by targeted reading of the court's PDF (local copy `research/sources/Thaler-v-Perlmutter-DC-Cir-2025.pdf`). The reporter citation and the certiorari denial are not contained in it (cited via Huynh 2026).
 
 ### United Nations – Universal Declaration of Human Rights, Art. 24 (1948)
 **Type:** Legal document
@@ -673,6 +707,14 @@
 **Limitations noted in the concept:** the paper makes no normative claim (evidence bar only); its causal weights are anchored in the human case, so it carries little evidence either way for non-human routes (P(X_T)).
 **Link:** https://arxiv.org/abs/2610.01002
 **Verification note:** Verified against full text on 5 October 2026 (PDF downloaded from arXiv, archived at `research/sources/Holyoak-Monti-Evidential-Analogy-2026.pdf`, text extraction at `research/sources/Holyoak-Monti-Evidential-Analogy-2026.txt`). All quotations and attributions used in the concept were located in the text (Introduction; Box 1; "Consciousness in Humans"; "Animals as a Calibration Case"; "What Does the Human Analogy Imply for AI Consciousness?"; final section).
+
+###  – Diverse routes to artificial consciousness: Deriving indicators from partly non-computational theories (2026)
+**Type:** Article (scientific preprint, version 1, December 2026; PhilArchive manuscript PERDRT; 43 pages; not peer-reviewed; no target journal stated). Author affiliations include University of Warwick, Google DeepMind, Birkbeck, Araya Inc., CNRS Paris-Saclay, Rethink Priorities, University of Bonn and Wellesley College. Funding stated for two authors (Longview Digital Minds Consortium and Langer Consortium; DFG); no competing interests; frontier LLMs (ChatGPT, Claude) used to identify weaknesses in drafts.
+**Relevance:** Extends the indicator method of Butlin et al. to theories that are not wholly computational. Ten dimensions of non-computational sensitivity; one candidate necessary condition each for RPT, FEP/PP, GWT and HOT variants; 16 indicators from CEMI, Orch-OR, GRT and ALARM. Adopted in Chapter 5 (paragraphs after the Holyoak/Monti weighting) and as glossary entry "Non-computational indicator".
+**Limitations noted in the concept:** indicators are not validated tests; theories are not endorsed or weighted. Further: some indicators draw on co-authors' own theories.
+**Adoption note:** Included as an exception to the preprint rule (no target journal stated), decision by Sascha, 29 December 2026.
+**Link:** https://philarchive.org/archive/PERDRT
+**Verification note:** Verified on 29 December 2026 against the full text (local PDF `research/sources/Percy-Diverse-routes-to-artificial-consciousness.pdf`). The computational-functionalism proviso attributed to Butlin et al. (2023) was checked against arXiv:2308.08708 (`research/sources/Butlin-et-al-Consciousness-in-AI-2023.pdf`).
 
 ### Fazi, M. Beatrice – Off-Centre AI: On Alignment, Antihumanism and AI Ethics (2026)
 **Type:** Article (scientific, peer-reviewed, Ars & Humanitas 20(1), 127–140)
@@ -1000,7 +1042,7 @@ Works the concept cites through another source ("zitiert nach / cited via"). Pos
 
 **Via Huynh (2026)** — full text read from Zenodo record 22276725 (complete edition, 3 September 2026):
 - Pramatha Nath Mullick v. Pradyumna Kumar Mullick, (1925) LR 52 IA 245 (Privy Council, 28 April 1925).
-- Thaler v. Perlmutter, 130 F.4th 1039 (D.C. Cir. 2025), cert. denied (U.S. 2 March 2026).
+- Thaler v. Perlmutter, 130 F.4th 1039 (D.C. Cir. 2025), cert. denied (U.S. 2 March 2026). The D.C. Circuit opinion has since been checked against the original (own entry under Legal Documents); the certiorari denial still rests on Huynh.
 - Ohio House Bill 469, 136th General Assembly (2025), as introduced.
 - Kwa, Thomas et al. (2025), "Measuring AI Ability to Complete Long Tasks", METR, arXiv:2503.14499 (v4: "…Long Software Tasks") — published as "Measuring AI Ability to Complete Long Software Tasks", *Advances in Neural Information Processing Systems 38* (NeurIPS 2025), pp. 102382–102435, DOI 10.52202/085713-3086 (preprint audit 10/05/2026, Crossref).
 - Favaro, Marina & Clark, Jack (4 June 2026), "When AI Builds Itself", Anthropic Institute — figures in Ch. 3 match the report page.

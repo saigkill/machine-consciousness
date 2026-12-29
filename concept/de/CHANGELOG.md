@@ -3,6 +3,29 @@
 Alle wesentlichen inhaltlichen Änderungen an `concept.md` werden hier dokumentiert. Format nach
 [Keep a Changelog](https://keepachangelog.com/); Versionsangaben folgen der Konzeptversion.
 
+## [2026-12-29]
+
+### Hinzugefügt
+
+- **Kapitel 7:** Indische Entscheidung im Fall Thaler (31.08.2026) zum Urheberrecht; *Thaler v. Perlmutter* am Original geprüft.
+- **Kapitel 5:** Indikatoren jenseits des komputationalen Funktionalismus (Percy et al. 2026, Preprint), mit Folgen für Vorsorgeprinzip, negative Statusbestimmung und Selbsterhaltung.
+- **Glossar:** "Nicht-komputationaler Indikator". **Anhang:** ein neuer Eintrag.
+
+## [2026-12-12]
+
+### Hinzugefügt
+
+- **Kapitel 7:** Weiterer Verlauf der "elektronischen Person" (EP-Entschließungen 2017/2020), DABUS-Patentverfahren, algorithmischer Konstitutionalismus (Szentgáli-Tóth, Lendvai & Berkes 2026).
+- **Kapitel 14:** Neuer Unterabschnitt zum Haftungsschild-Einwand (Bryson, Diamantis & Grant 2017), als offen markiert.
+- **Anhang:** drei neue Einträge.
+
+## [2026-12-11]
+
+### Geändert
+
+- **Kapitel 6: „Gegenposition: Fischers Einwand" ist jetzt „Der Einwand der disjunkten Leben".** Die Zuschreibung des *disjoint-lives model* und der Überlappungsketten-Antwort an Fischer (2020) ist entfernt, weil sie sich nicht gegen den Volltext belegen lässt (Buch nicht verfügbar; das Précis Fischer 2022 enthält die Passage nicht). Das Modell gilt jetzt als eigene Gedankenfigur, die Antwort stützt sich auf Parfit (1984), dessen Volltext ebenfalls noch nicht geprüft ist (Verifikationsvermerk im Text).
+- **Anhang:** Eintrag Fischer (2020) entfernt (im Konzept nicht mehr zitiert); er bleibt mit Verifikationsvermerk in `research/sources.md`.
+
 ## [2026-11-23]
 
 ### Hinzugefügt

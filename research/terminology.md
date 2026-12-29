@@ -11,6 +11,15 @@ C_I/C_P untranslated).
 
 ---
 
+## Legal personhood (Chapters 7 and 14)
+
+| German | English | Note |
+|---|---|---|
+| algorithmischer Konstitutionalismus | algorithmic constitutionalism | Szentgáli-Tóth, Lendvai & Berkes 2026 |
+| Haftungsschild | liability shield | Bryson, Diamantis & Grant 2017 |
+
+---
+
 ## Core terms (Chapters 1–5)
 
 | German | English | Note |
@@ -49,6 +58,7 @@ C_I/C_P untranslated).
 | ereignisgetriebene Wachheit | event-driven wakefulness | engineering practice, no attribution (see sources.md) |
 | priorisierter Zielspeicher | prioritized goal store | engineering practice, no attribution |
 | Bewertung von Angemessenheit | assessing appropriateness | Horvitz 1999 (mixed-initiative); not "calibrated initiative" |
+| nicht-komputationaler Indikator | non-computational indicator | Percy et al. 2026; Ch. 5 |
 | Bindungsproblem | binding problem | Ch. 5; the unity gap of a distributed architecture; distinct from the "hard problem" |
 
 ## Continuity (Chapter 6)

@@ -3,6 +3,29 @@
 All substantive changes to `concept.md` are documented here. Format follows
 [Keep a Changelog](https://keepachangelog.com/); version numbers follow the concept version.
 
+## [2026-12-29]
+
+### Added
+
+- **Chapter 7:** Indian copyright order in Thaler (31 August 2026); *Thaler v. Perlmutter* checked against the original.
+- **Chapter 5:** Indicators beyond computational functionalism (Percy et al. 2026, preprint), with consequences for the precautionary principle, negative status determination and self-preservation.
+- **Glossary:** "Non-computational indicator". **Appendix:** one new entry.
+
+## [2026-12-12]
+
+### Added
+
+- **Chapter 7:** What became of the "electronic person" (EP resolutions 2017/2020), the DABUS patent cases, algorithmic constitutionalism (Szentgáli-Tóth, Lendvai & Berkes 2026).
+- **Chapter 14:** New subsection on the liability-shield objection (Bryson, Diamantis & Grant 2017), marked as open.
+- **Appendix:** three new entries.
+
+## [2026-12-11]
+
+### Changed
+
+- **Chapter 6: "Counter-Position: Fischer's Objection" is now "The Disjoint-Lives Objection".** The attribution of the disjoint-lives model and the overlapping-chains reply to Fischer (2020) is removed because it cannot be verified against full text (book unavailable; the 2022 précis does not contain the passage). The model is now a thought construction of our own; the reply rests on Parfit (1984), whose full text has not been checked either (verification note in the text).
+- **Appendix:** Fischer (2020) entry removed (no longer cited in the concept); it remains in `research/sources.md` with a verification note.
+
 ## [2026-11-23]
 
 ### Added

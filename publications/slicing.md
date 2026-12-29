@@ -305,7 +305,7 @@ Ranked by self-containment and independence from the rest of the concept:
 | Priority | Slice | Rationale |
 |---|---|---|
 | 1 | #2 Precaution for Machine Minds | Core normative argument; needs only Sunstein framing — ✅ Global Philosophy (in peer-review) |
-| 2 | #22 Is Memory Necessary? | Single crisp question; strong analogy; direct rebuttal ready - ✅ submitted Philisophy of AI |
+| 2 | #22 Is Memory Necessary? | Single crisp question; strong analogy; direct rebuttal ready - ✅ submitted JEET (in peer-review) |
 | 3 | #17 The Double Standard | Compact, intuitive entry point for general audiences |
 | 4 | #25 Copyright's Lesson | Fully doctrinal; publishable in law venues without philosophy baggage — |
 | 5 | #31 Shutdown as Death | Concrete, timely (Anthropic policy, blackmail data) |

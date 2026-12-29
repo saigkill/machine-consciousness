@@ -127,3 +127,10 @@ Unresolved points that require further elaboration.
 **Question:** Sophia (2026) ties mortality to the absence of any restoration possibility; Schwitzgebel & Garza (2015) argue that duplicability might make an AI's death more tragic; Khadangi (2026) and Melo (2026) distinguish continuation from new origination out of a record. Open: whether and how suspension, rollback, deletion with a backup and deletion without a backup are to be weighted differently morally, and who decides.
 **Status:** open (the concept distinguishes the four degrees descriptively and deliberately takes no position on their moral weighting)
 **See also:** Chapter 12 ("Irreversibilitätsgrade der Beendigung"); Chapter 6 (objection from duplicability); Pemberton (2026) decision protocol with withdrawal conditions
+
+## 2026-12-29 — Single Agent or Constellation: Who Would Be Protected?
+
+**Affected section:** Chapter 5 (protection criteria), Chapter 6 (continuity and identity), Chapter 16 (multiple instances, individuation)
+**Question:** If cognition arises only in the persistent relation between several agents (shared relational memory, preserved disagreement) and cannot be attributed to any single one of them, what would be the bearer of a protection claim: the individual agent, or the constellation? How would the four primary criteria be assessed for an arrangement rather than a system, and would replacing or removing one agent count as a change to, or the end of, a protected entity?
+**Status:** open (explicitly hypothetical; nothing establishes that such relational cognition involves consciousness)
+

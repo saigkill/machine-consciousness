@@ -483,7 +483,7 @@ NORMATIVE:
 - Personal continuity (C_P) — same experiencing subject living and experiencing its own continuation
 - Phenomenal continuity (C_Φ) — the ongoing experienced "now," treated as a separate form
 - C-fallacy — mistaking possession of weaker continuity forms for stronger ones
-- Disjoint-lives model (Fischer) — lives with no psychological connection across phases, tests identity
+- Disjoint-lives model (own construction, not attributed) — lives with no psychological connection across phases, tests identity
 - Embodiment (Butlin et al.) — one of 14 architectural consciousness indicators, given developmental reading here
 
 ## NORMATIVE
@@ -498,7 +498,6 @@ NORMATIVE:
 - Melo (2026) — ontology of avatars, five/six continuity forms
 - Metzinger — C-fallacy (Glossary)
 - Jakobi, Sirona & Sirona (2026) — honest continuity
-- Fischer (2020) — disjoint-lives model, psychological unity
 - Parfit (1984) — overlapping chains of psychological continuity
 - Rouleau & Levin (2026) — consciousness beyond the brain, pre-neural roots
 - Di Paolo & Thompson (2024) — enactive theory of embodiment

@@ -10,6 +10,49 @@ An entry may later be extended (e.g., after feedback), but never deleted.
 
 ---
 
+## 2026-12-29 — Indian copyright order (Thaler) added to Chapter 7
+
+- **Decision:** The order of the Indian Registrar of Copyrights of 31 August 2026 is integrated into the copyright section of Chapter 7 (concept de/en and both books); the appendix citation of Thaler v. Perlmutter now records that the opinion was checked against the original.
+- **Reason:** India separates the originality of AI output from authorship and leaves AI personhood to Parliament; this extends the comparison in Chapter 7 with a primary source.
+- **Scope / Consequences:** Chapter 7 now covers India. No change to the protection criteria.
+
+## 2026-12-29 — Maaz & Ahmad (2026) not included: copyright for AI-generated content
+
+- **Decision:** Maaz & Ahmad (2026), "Copyright Protection for AI-Generated Content" (ICLT 2026 proceedings, DOI 10.2991/978-94-6239-915-0_36), is not added to the concept, the book projects or `research/sources.md`.
+- **Reason:** Not included: doctrinal overview without a new argument on protection-worthiness; the cases it reports should be cited from the primary decisions.
+- **Scope / Consequences:** No change to the concept. Entry removed from `temp-article.md`. The Indian Copyright Office order in Thaler (31 August 2026) and Thaler v. Perlmutter (D.C. Cir. 2025) are to be checked against the originals.
+
+## 2026-12-29 — Xie (2026) not included: operational silicon-based self
+
+- **Decision:** Xie Haihong (2026), "Can Silicon-Based Systems Possess a Self?", is not added to the concept, the book projects or `research/sources.md`.
+- **Reason:** Not included: single-instance self-experiment relying on self-reported scores, with post-hoc exclusion of contrary runs; no target journal.
+- **Scope / Consequences:** No change to the concept. Entry removed from `temp-article.md`.
+
+## 2026-12-29 — Percy et al. (2026) added: indicators from partly non-computational theories
+
+- **Decision:** Percy et al. (2026), "Diverse routes to artificial consciousness", is integrated into Chapter 5 of `concept/de` and `concept/en` and both book projects, as an exception to the preprint rule (no target journal stated).
+- **Reason:** Butlin et al. cover only computational functionalism; Percy et al. show what a negative indicator result leaves open, which justifies an exception to the preprint rule.
+- **Scope / Consequences:** The protection criteria are unchanged. Indicator findings are now described as relative to the set of theories examined.
+
+## 2026-12-29 — Younesian, "The Marriage of Language Models": not included; follow-up question opened
+
+- **Decision:** Younes Younesian, "The Marriage of Language Models" (manuscript), is not included in the concept or sources. The question "single agent or constellation: who would be protected?" is added to `discussion/open_questions.md`.
+- **Reason:** (Sascha, confirming the proposed wording) Unpublished manuscript with no named journal and no empirical work; does not address protection criteria and explicitly claims nothing about consciousness.
+- **Scope / Consequences:** The open question is formulated as our own and attributes nothing to the manuscript.
+
+## 2026-12-29 — Huang (2026), "AI Legislation Inspired by International Law": not included
+
+- **Decision:** Wanhong Huang (2026), "Artificial Intelligence Legislation Inspired by International Law" (working paper, Zenodo record 25622716), is not included in the concept or sources.
+- **Reason:** (Sascha, confirming the proposed wording) Working paper without peer review that relies heavily on the author's own monographs with no named venue; rules out moral status of AI by stipulation and addresses AI legislation rather than protection criteria.
+
+## 2026-12-29 — Three Scholar Alert articles not included (Bossolasco, Coverstone, Martínez Álvarez)
+
+- **Decision:** Not included in the concept or sources: Bossolasco (2026), "From Biological Machinery to Technological Machinery"; Coverstone (2026), "In Defense of the Outsider" (for now); Martínez Álvarez (2026), "Algorithmic Feeling".
+- **Reason:** (Sascha, confirming the proposed wording)
+  - Bossolasco: unreliable venue (wrong journal name in page headers, unrelated keywords, unfinished author declarations); content largely covered already.
+  - Coverstone: apparently self-published without peer review; central claim not backed by studies.
+  - Martínez Álvarez: does not address the protection of technical life; self-published book without peer review.
+
 ## 2026-11-05 — Architecture path added to Chapter 5, as its own section
 
 - **Decision:** The five-component architecture required by humanoid household robots
@@ -294,6 +337,18 @@ An entry may later be extended (e.g., after feedback), but never deleted.
 - **Decision:** Sophia (2026, preprint) is recorded in `research/sources.md` with reservations (preprint, author identity unverified, LLM use disclosed). Kleiner (2024) and Hinton (2022) are added as background sources for "mortal computation". Integration into the concept (Chapters 6 and 9) is prepared but not yet written.
 - **Reason:** "I find the point of mortality interesting. I want to pursue it further." (Sascha) The paper isolates mortality (irreversible risk of permanent cessation) as a condition separate from non-copyability, which opens a line of thought the concept has not yet worked out.
 - **Scope / Consequences:** Statements about Khadangi, Kleiner, Hinton and Seth are not taken over from Sophia's account. They are used only where verified against full text. Seth is not yet verified. Sophia's conclusion (current AI excluded on structural grounds) is conditional on her own hypothesis and is treated as a counter-position to the precautionary principle, not adopted. Mortality is to be examined as a theme in its own right, starting from what the concept already says about shutdown, reset and termination.
+
+## 2026-12-11 — Fischer (2020): attribution removed from the JEET article, concept and books
+
+- **Decision:** The disjoint-lives model and the overlapping-chains reply are no longer attributed to John Martin Fischer. The model is presented as a thought construction of our own; the reply rests on Parfit (1984). Applied in the JEET article ("Is Memory Necessary?"), `concept/de` and `concept/en` (Chapter 6), both book projects, `concept_digest.md`, and `sources.md` (verification notes).
+- **Reason:** "Fischer's book unavailable, attribution not verifiable from full text." (Sascha) The only Fischer text at hand, the 2022 précis in *The Journal of Ethics* 26, contains neither the model nor the Parfit overlap argument, and the project rule forbids attributions from model knowledge.
+- **Scope / Consequences:** Parfit (1984) is also not available as full text, so the overlapping-chains reading stays flagged as unverified (Part III of *Reasons and Persons* to be checked). Re-attribute to Fischer only after checking the book. Not yet changed: `publications/scientific/en/Journal Philosophy of AI/` (article.md, references, verification_notes.md), which still carries the old attribution.
+
+## 2026-12-12 — Szentgáli-Tóth et al. (2026) and Bryson et al. (2017) added
+
+- **Decision:** The chapter on algorithmic constitutionalism is integrated into Chapters 7 and 14 of `concept/de` and `concept/en` and both book projects; the liability-shield objection is recorded as open.
+- **Reason:** (to be supplied by Sascha)
+- **Scope / Consequences:** Attribution topic only; protection criteria (Chapter 5) unchanged.
 
 ---
 

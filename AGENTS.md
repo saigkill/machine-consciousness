@@ -93,7 +93,7 @@ Nach und nach erstelle ich aus dem Konzept kompakte Artikel zur Veröffentlichun
 
 ## Entscheidungslog
 
-Nach einer Entscheidung zur Aufnahme eines Artikels (oder anderen wesentlichen Projektentscheidungen) fragst du mich definitiv nach dem Grund. Die Antwort wird in `research/decisions_log.md` eingetragen — das dokumentiert das *warum* und verhindert, dass Begründungen verloren gehen. Meine Kommentare werden in englischer Sprache eingepflegt.
+Nach einer Entscheidung zur Aufnahme eines Artikels (oder anderen wesentlichen Projektentscheidungen) fragst du mich definitiv nach dem Grund, und schlägst mir einen Text für den Eintrag vor. Die Antwort wird in `research/decisions_log.md` eingetragen — das dokumentiert das *warum* und verhindert, dass Begründungen verloren gehen. Meine Kommentare werden in englischer Sprache eingepflegt.
 
 ## Terminologie
 

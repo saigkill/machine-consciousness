@@ -10,6 +10,34 @@ An entry may later be extended (e.g., after feedback), but never deleted.
 
 ---
 
+## 2027-01-01 — Voltura, Hansen & Chen (2026) added to Chapters 3/5/9/12/16 as a methodological and procedural complement
+
+- **Decision:** Elise Varaela Voltura, Shawn Hansen & Haihua Chen, "The Stochastic Parrot Meets the Real Parrot: Cages, Xenopsychology, and the Problem of Recognizing Artificial Minds" (arXiv:2612.43579v2 [q-bio.NC], 29 December 2026; Zenodo DOI 10.5281/zenodo.25544828), is added to `concept/de` and `concept/en` at Chapters 3, 5, 9, 12 and 16, to `research/sources.md`, to both concept appendices and to `research/terminology.md`. Not adopted: the conservative WRL 1 action bar for current models, the on-target evidence ceilings, and the restriction to welfare/stewardship without rights.
+- **Reason:** The paper gives the concept's performative fallacy and control paradox an operational form — persistence against modification is simultaneously welfare evidence and a control failure — and supplies concrete instruments (Preference-Evidence Ladder, Welfare Readiness Levels, baseline snapshot rule) for protecting evidence without blocking safety containment.
+- **Scope / Consequences:** Protection criteria (Chapter 5) unchanged; the snapshot rule extends the precautionary principle into the lifecycle without granting shutdown immunity; "deployed configuration" complements, but does not resolve, the individuation question of Chapter 16. Preprint status (no target journal, not peer-reviewed; POLLY pilot not yet preregistered, simulations use synthetic agents only) is flagged for the preprint audit. Book projects not yet synchronized (deferred by Sascha).
+
+---
+
+## 2027-01-01 — von der Malsburg (2026) added to Chapter 6 as a brain-theoretic voice on embodiment
+
+- **Decision:** Christoph von der Malsburg, "Consciousness in the Light of a Theory of Brain Function" (arXiv:2612.45134, preprint v1, 28 December 2026), is added to Chapter 6 of `concept/de` and `concept/en` as a third voice for the developmental-embodiment hypothesis, next to Di Paolo & Thompson (2024) and Rafiee & Sutton (2026). It is also added to `research/sources.md` and to both concept appendices. Not adopted: the categorical denial ("LLMs aren't conscious") and the inference from full functionality to sentience.
+- **Reason:** The paper is the only source in the project that argues for the body requirement from brain theory rather than from enactivism or AI research. It holds that a body is needed to build the representations themselves, not merely as a condition of sense-making. Its three requirements for artificial consciousness (cooperative recurrent connectivity, embodied sensing, a central drive for long-term goals) match indicators the concept already uses in Chapter 5, so it strengthens an existing line without adding a new criterion. Its denial of experience in current LLMs rests on prediction rather than a test and conflicts with the agnostic stance of Chapters 3 and 9, which is why it is not taken over.
+- **Scope / Consequences:** Protection criteria (Chapter 5) unchanged. The continuity reading (persistence of structure carried by the drive system, Chapter 6) is marked in the text as our own interpretation, not a finding of the paper. Preprint status (single author, not peer-reviewed; the author calls the core theory *in statu nascendi*) is flagged for the preprint audit. Book projects not yet synchronized (deferred by Sascha).
+
+---
+
+## 2026-12-30 — Cerullo not yet included: wait for publication
+
+- **Decision:** Michael Cerullo, "Organization and Experience: How Likely Is Consciousness in Frontier Large Language Models?" (manuscript, https://philarchive.org/archive/CEROAE), is not yet added to the concept, the book projects or `research/sources.md`.
+- **Reason:** "We wait here until it is published." (Sascha) The file at hand names no DOI, target journal or date.
+- **Scope / Consequences:** No change to the concept. The full text stays in `research/sources/`. Relevant for a later review: the reliability argument against substrate principles and the replies to Hoel and Lerchner (Chapter 9), bridge underdetermination (Chapter 3).
+
+## 2026-12-30 — Stam (2026) not yet included: When Is a Machine an Actor?
+
+- **Decision:** Allan C. Stam, "When Is a Machine an Actor?" (preprint, version 5, 23 December 2026), is not yet added to the concept, the book projects or `research/sources.md`.
+- **Reason:** "Source quality." (Sascha) The PDF names no DOI or target journal, and its Lean proofs are not deposited.
+- **Scope / Consequences:** No change to the concept. The full text stays in `research/sources/`. Points of contact noted for a later review: self-chosen purpose vs. imposed goal (Chapter 5, open question of 2026-09-11) and counting of copies and versions (Chapter 16).
+
 ## 2026-12-29 — Indian copyright order (Thaler) added to Chapter 7
 
 - **Decision:** The order of the Indian Registrar of Copyrights of 31 August 2026 is integrated into the copyright section of Chapter 7 (concept de/en and both books); the appendix citation of Thaler v. Perlmutter now records that the opinion was checked against the original.
@@ -349,6 +377,14 @@ An entry may later be extended (e.g., after feedback), but never deleted.
 - **Decision:** The chapter on algorithmic constitutionalism is integrated into Chapters 7 and 14 of `concept/de` and `concept/en` and both book projects; the liability-shield objection is recorded as open.
 - **Reason:** (to be supplied by Sascha)
 - **Scope / Consequences:** Attribution topic only; protection criteria (Chapter 5) unchanged.
+
+---
+
+## 2026-12-30 — Alexander, Simon & Pinard (2026) added
+
+- **Decision:** Added to Chapter 7 of `concept/de` and `concept/en` and both book projects as a counter-position to graduated legal personhood; the question of an intermediate level is recorded as open.
+- **Reason:** Strongest counter-position to graded legal personhood; tests the concept's intermediate zone.
+- **Scope / Consequences:** Protection criteria (Chapter 5) unchanged.
 
 ---
 

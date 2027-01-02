@@ -15,6 +15,8 @@ C_I/C_P untranslated).
 
 | German | English | Note |
 |---|---|---|
+| Rechtsidentität | legal identity | Alexander, Simon & Pinard 2026; non-fictional personhood |
+| fiktive / nicht-fiktive Person | fictional / non-fictional person | Alexander, Simon & Pinard 2026 |
 | algorithmischer Konstitutionalismus | algorithmic constitutionalism | Szentgáli-Tóth, Lendvai & Berkes 2026 |
 | Haftungsschild | liability shield | Bryson, Diamantis & Grant 2017 |
 
@@ -131,6 +133,19 @@ C_I/C_P untranslated).
 | S-Risiko | s-risk | Baumann 2022 / Jarvis-Campbell 2026 — severe suffering at astronomical scale |
 | inzidentelles Leid | incidental suffering | Baumann 2022 / Jarvis-Campbell 2026 |
 | agentielles Leid | agential suffering | Baumann 2022 / Jarvis-Campbell 2026 |
+
+## Evidence and precaution (Chapters 3, 5, 9, 12, 16)
+
+| German | English | Note |
+|---|---|---|
+| Janus-Konflikt | Janus conflict | Voltura, Hansen & Chen 2026; Kap. 3, 9 — welfare evidence and control failure are one behavior |
+| Xenopsychologie | xenopsychology | Voltura, Hansen & Chen 2026; Kap. 3 — term stays English in German text where quoted |
+| Agency/Constraint Profile | Agency/Constraint Profile | Voltura, Hansen & Chen 2026; Kap. 5, 16 — keep English term; describes the "cage" |
+| Training Provenance Record | Training Provenance Record | Voltura, Hansen & Chen 2026; Kap. 5, 12 |
+| Preference-Evidence Ladder | Preference-Evidence Ladder | Voltura, Hansen & Chen 2026; Kap. 5 — six rungs, weighted by distance from the training target |
+| Welfare Readiness Levels (WRL) | Welfare Readiness Levels (WRL) | Voltura, Hansen & Chen 2026; Kap. 5, 12 — WRL 0–5; keep abbreviation |
+| Snapshot-Regel | snapshot rule | Voltura, Hansen & Chen 2026; Kap. 9, 12, 16 — baseline preservation before modification |
+| deployed configuration | deployed configuration | Voltura, Hansen & Chen 2026; Kap. 5, 12, 16 — keep English term in German text |
 
 ## Politics / Society (Chapters 17–19)
 

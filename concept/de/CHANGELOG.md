@@ -3,6 +3,42 @@
 Alle wesentlichen inhaltlichen Änderungen an `concept.md` werden hier dokumentiert. Format nach
 [Keep a Changelog](https://keepachangelog.com/); Versionsangaben folgen der Konzeptversion.
 
+## [2027-01-02]
+
+### Geändert
+
+- **Gesamtes Konzept (de):** Überarbeitung zur besseren Lesbarkeit nach dem Skill `humanizer`: Gedankenstriche durch Doppelpunkte, Kommas und Klammern ersetzt, Bereichsangaben unverändert; Kontraste („nicht X, sondern Y“), Füllwörter und verschachtelte Sätze reduziert; Überschriften nur in der Zeichensetzung angepasst. Kapitel 1 bis 20, Anhang und Glossar überarbeitet. Inhalt, Quellen, Zahlen und Zitate unverändert.
+- **Kapitel 6 (Rouleau & Levin, 2026):** Darstellung gegen den Volltext korrigiert. Das Paper ist ein Meinungsbeitrag, kein empirischer Befund; Zuschreibungen zu „prä-neuralen Wurzeln“ und zum Theorie-Mapping (Seth & Bayne 2022, Tabelle 1) präzisiert.
+- **Kapitel 9:** Gegenpositionen (Bekkers & Ciaunica, Chishchin, Azevedo, Sophia, Almodarresieh, Oliveira, McClelland, Cecchinato u. a.) in den Überschriften und Divergenz-Labels überarbeitet, ohne Änderung der Argumente.
+
+## [2027-01-01]
+
+### Hinzugefügt
+
+- **Kapitel 6:** Von der Malsburg (2026, Preprint) als dritte Stimme zur Verkörperungshypothese, mit der Abgrenzung seiner Verneinung der LLM-Erfahrung und der Deutung zur Kontinuität als eigener Lesart.
+- **Kapitel 3:** Der Janus-Konflikt (Voltura, Hansen & Chen 2026, Preprint) als gemeinsame Wurzel von P-Fehlschluss und Control Paradox; Xenopsychologie, symmetrische Zuschreibungsfehler und „The cage is an experimental variable and has to be measured from the start".
+- **Kapitel 5:** Neuer Abschnitt zu Volturas vier Instrumenten (Agency/Constraint Profile, Training Provenance Record, Preference-Evidence Ladder, Welfare Readiness Levels WRL 0–5) und zur *deployed configuration* als Bewertungseinheit, mit Abgrenzung gegen WRL-1-Action-Bar, Trainingsdistanz-Obergrenzen und Fürsorge statt Rechte.
+- **Kapitel 9:** Operationale Fassung des Control Paradox und Verweis auf die Snapshot-Regel als verfahrenstechnisches Gegengewicht.
+- **Kapitel 12:** Neuer Abschnitt „Die Snapshot-Regel: Beweissicherung vor Modifikation" mit sechs Sicherungen, Notfall-Eindämmung ohne Verzögerung und der Selbstanwendungsgrenze („The safeguard that protects evidence of persistence is also a route to survival").
+- **Kapitel 16:** Die *deployed configuration* als ontologisch neutrale Bewertungseinheit und als Ergänzung zu den Individualisierungsansätzen.
+- `research/terminology.md`: neuer Abschnitt „Evidence and precaution (Chapters 3, 5, 9, 12, 16)". `research/decisions_log.md`: Eintrag vom 2027-01-01 zu Voltura, Hansen & Chen. **Anhang:** zwei neue Einträge.
+
+### Nicht aufgenommen
+
+- Volturas konservative Einstufung aktueller Frontier-Modelle („mostly sit at WRL 1") und die Obergrenzen für *on-target*-Evidenz.
+- Die Beschränkung auf eine Ethik von Wohlfahrt und Fürsorge ohne Rechte („we favor an ethic of welfare and stewardship over one of rights").
+
+## [2026-12-30]
+
+### Hinzugefügt
+
+- **Kapitel 7:** Gegenposition zur abgestuften Rechtspersönlichkeit (Alexander, Simon & Pinard 2026); Zwischenstufe als offen markiert.
+- **Anhang:** ein neuer Eintrag.
+
+### Geändert
+
+- **Anhang:** Publikationsstand von Arbel et al., Bekkers & Ciaunica und Macar et al. aktualisiert.
+
 ## [2026-12-29]
 
 ### Hinzugefügt

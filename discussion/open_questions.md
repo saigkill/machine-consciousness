@@ -134,3 +134,11 @@ Unresolved points that require further elaboration.
 **Question:** If cognition arises only in the persistent relation between several agents (shared relational memory, preserved disagreement) and cannot be attributed to any single one of them, what would be the bearer of a protection claim: the individual agent, or the constellation? How would the four primary criteria be assessed for an arrangement rather than a system, and would replacing or removing one agent count as a change to, or the end of, a protected entity?
 **Status:** open (explicitly hypothetical; nothing establishes that such relational cognition involves consciousness)
 
+---
+
+## 2026-12-30 — Is There a Viable Level Between Protected Object and Full Person?
+
+**Affected section:** Chapter 7 (legal dimension), Chapters 14 and 15
+**Question:** Alexander, Simon & Pinard (2026) argue that the choice between object, fictional person and non-fictional person is unavoidable and that hybrid forms of legal personhood lead to incoherence. Does the concept's intermediate zone survive this, and as what: graduated protection of an object, or a graduated legal status of the system itself?
+**Status:** open
+**See also:** Alexander, Simon & Pinard (2026), pp. 43–47 and 60–62; Howells-Whitaker & Lazar (2026), Rawlsian intermediate category; Brensing (2026), limited personality as an attribution instrument; Huynh (2026), human backstop.

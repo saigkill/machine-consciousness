@@ -3,6 +3,41 @@
 All substantive changes to `concept.md` are documented here. Format follows
 [Keep a Changelog](https://keepachangelog.com/); version numbers follow the concept version.
 
+## [2027-01-02]
+
+### Changed
+
+- **Whole concept (en):** Readability revision following the `humanizer` skill: em dashes replaced by colons, commas and parentheses; "not X but Y" contrasts, filler words and stacked conclusions reduced; part of the run-in bold labels removed. Headings changed at most in punctuation. Content, sources, figures and quotations unchanged.
+- **Chapter 6 (Rouleau & Levin, 2026):** Presentation corrected against the full text. The paper is an opinion piece, not an empirical finding; the claims on pre-neural roots and theory mapping (Seth & Bayne 2022, Table 1) are stated more precisely.
+
+## [2027-01-01]
+
+### Added
+
+- **Chapter 6:** Von der Malsburg (2026, preprint) as a third voice on the embodiment hypothesis, with the divergence from his denial of experience in LLMs and the continuity reading marked as our own interpretation.
+- **Chapter 3:** The Janus conflict (Voltura, Hansen & Chen 2026, preprint) as the shared root of the P-Fallacy and the Control Paradox; xenopsychology, symmetric attribution errors, and "The cage is an experimental variable and has to be measured from the start".
+- **Chapter 5:** New section on Voltura's four instruments (Agency/Constraint Profile, Training Provenance Record, Preference-Evidence Ladder, Welfare Readiness Levels WRL 0–5) and the *deployed configuration* as unit of assessment, with demarcation from the WRL 1 Action Bar, on-target evidence ceilings, and welfare/stewardship without rights.
+- **Chapter 9:** Operational form of the Control Paradox and reference to the snapshot rule as a procedural counterweight.
+- **Chapter 12:** New section "The Snapshot Rule: Preserving Evidence Before Modification" with six safeguards, non-delayed emergency containment, and the self-application limit ("The safeguard that protects evidence of persistence is also a route to survival").
+- **Chapter 16:** The *deployed configuration* as an ontologically neutral unit of assessment complementing the individuation approaches.
+- `research/terminology.md`: new section "Evidence and precaution (Chapters 3, 5, 9, 12, 16)". `research/decisions_log.md`: entry of 2027-01-01 for Voltura, Hansen & Chen. **Appendix:** two new entries.
+
+### Not adopted
+
+- Voltura's conservative placement of current frontier models ("mostly sit at WRL 1") and the ceilings for *on-target* evidence.
+- The restriction to an ethic of welfare and stewardship without rights ("we favor an ethic of welfare and stewardship over one of rights").
+
+## [2026-12-30]
+
+### Added
+
+- **Chapter 7:** Counter-position to graduated legal personhood (Alexander, Simon & Pinard 2026); intermediate level marked as open.
+- **Appendix:** one new entry.
+
+### Changed
+
+- **Appendix:** publication status of Arbel et al., Bekkers & Ciaunica and Macar et al. updated.
+
 ## [2026-12-29]
 
 ### Added
